@@ -76,4 +76,10 @@ app.post("/api/vacation",
     })
 );
 
-export default app;
+app.get("/health", (req: express.Request, res: express.Response) => {
+    return res.status(200).json({ ok: true, message: "Health Check is complete"})
+})
+
+app.listen(PORT, () => {
+    console.log(`API listening on http://localhost:${PORT}`);
+});
