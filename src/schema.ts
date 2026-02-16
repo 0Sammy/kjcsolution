@@ -13,7 +13,7 @@ export const contactSchema = z.object({
 // Vacation Page
 export const vacationSchema = z.object({
   fullName: z.string().min(2).max(80),
-  email: z.string().email().max(120),
+  email: z.email().max(120),
   arrivalCity: z.string().min(2).max(120),
   phone: z.string().min(5).max(30).optional(),
   dateOfBirth: z.string().min(4).max(40),
